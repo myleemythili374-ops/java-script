@@ -1,0 +1,28 @@
+function show() {
+
+    const now = new Date();
+
+    function getDate() {
+        return now.toLocaleDateString();
+    }
+
+    function getTime() {
+        return now.toLocaleTimeString();
+    }
+
+    function display() {
+        document.getElementById("demo").innerHTML =
+            "📅 " + getDate() + "<br>⏰ " + getTime();
+    }
+
+    function styleText() {
+        let d = document.getElementById("demo");
+        d.style.color = "green";
+        d.style.backgroundColor = "lightyellow";
+        d.style.padding = "10px";
+        d.style.borderRadius = "10px";
+    }
+
+    display();
+    styleText();
+}

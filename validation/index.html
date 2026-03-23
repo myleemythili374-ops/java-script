@@ -1,0 +1,24 @@
+function validateForm()
+{
+    var name = document.getElementById("name").value;
+    var email = document.getElementById("email").value;
+    var msg = document.getElementById("msg");
+
+    if(name == "")
+    {
+        msg.innerHTML = "Name cannot be empty";
+        msg.style.color = "red";   // 🔴 color added
+        return false;
+    }
+
+    if(email == "")
+    {
+        msg.innerHTML = "Email cannot be empty";
+        msg.style.color = "red";   // 🔴 color added
+        return false;
+    }
+
+    msg.innerHTML = "Form submitted successfully";
+    msg.style.color = "green";   // 🟢 success color
+    return true;
+}

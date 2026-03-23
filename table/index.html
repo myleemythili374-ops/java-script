@@ -1,0 +1,13 @@
+function printTable() {
+    let num = document.getElementById("num").value;
+    let text = "";
+
+    for (let i = 1; i <= 10; i++) {
+        text += `<b>${num} × ${i} = ${num * i}</b><br>`;
+    }
+
+    let res = document.getElementById("result");
+    res.innerHTML = text;
+    res.style.color = "blue";
+    res.style.fontSize = "18px";
+}
